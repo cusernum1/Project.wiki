@@ -10,4 +10,5 @@
 
 ---
 # Эксперты:
-* 
+* [a-egorovva](https://github.com/a-egorovva)
+* [doSshikK](https://github.com/doSshikK)
