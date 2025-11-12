@@ -10,5 +10,5 @@
 
 ---
 # Эксперты:
-* [a-egorovva](https://github.com/a-egorovva)
-* [doSshikK](https://github.com/doSshikK)
+* [a-egorovva](https://github.com/a-egorovva) (Ангелина Егорова)
+* [doSshikK](https://github.com/doSshikK) (Дарья Митцева)
