@@ -1,4 +1,4 @@
-![alt](url)# Архитектура / HLD — StyleBuddy
+Архитектура / HLD — StyleBuddy
 
 ## Акторы:
 - Пользователь
